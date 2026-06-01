@@ -1,0 +1,17 @@
+# Build output
+build/
+
+# ESP-IDF generated config
+sdkconfig
+sdkconfig.old
+
+# Component manager downloads
+managed_components/
+dependencies.lock
+
+# VSCode local settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
